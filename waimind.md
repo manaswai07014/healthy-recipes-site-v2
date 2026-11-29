@@ -18,44 +18,44 @@ This page is the **official website of the Waimind mobile app**, published by th
 ### 📸 AI Photo Logging
 Take a photo of a meal; the AI identifies the food and estimates calories and macros instantly.
 
-![AI Photo Logging](/assets/waimind/img_07443f0164a8.jpg)
+<img src="/assets/waimind/img_07443f0164a8.jpg" alt="AI Photo Logging - Main screen" width="714" height="1280" fetchpriority="high" decoding="async">
 *Main screen — AI photo logging*
 
 ### 📊 Daily Nutrition Targets
 Set calorie goal plus protein, carbs, fat, fiber, sugar and sodium targets. Track your progress visually.
 
-![Daily Nutrition Targets](/assets/waimind/img_6d48dfa98556.jpg)
+<img src="/assets/waimind/img_6d48dfa98556.jpg" alt="Daily Nutrition Targets" width="714" height="1280" loading="lazy" decoding="async">
 *Daily nutrition targets*
 
 ### 📦 Barcode Scanning
 Scan packaged foods and import the nutrition facts automatically.
 
-![Barcode Scanning](/assets/waimind/img_5a8eb766a452.jpg)
+<img src="/assets/waimind/img_5a8eb766a452.jpg" alt="Barcode Scanning" width="714" height="1280" loading="lazy" decoding="async">
 *Barcode scanning*
 
 ### 📈 Progress Tracking
 Weight chart (7 / 30 / 90 days), water intake, daily steps and activity burn (Health Connect supported).
 
-![Progress Tracking](/assets/waimind/img_b6c3cef9baa4.jpg)
+<img src="/assets/waimind/img_b6c3cef9baa4.jpg" alt="Progress Tracking" width="714" height="1280" loading="lazy" decoding="async">
 *Progress tracking*
 
 ### 🤖 AI Weekly Report
 A short review of your week with practical suggestions.
 
-![AI Weekly Report](/assets/waimind/img_c2c5b725f98c.jpg)
+<img src="/assets/waimind/img_c2c5b725f98c.jpg" alt="AI Weekly Report" width="714" height="1280" loading="lazy" decoding="async">
 *AI weekly report*
 
 ### 🔒 Privacy by Design
 Health data is never sold and never used for advertising targeting.
 
-![Privacy Settings](/assets/waimind/img_ed5b251b1368.jpg)
+<img src="/assets/waimind/img_ed5b251b1368.jpg" alt="Privacy Settings" width="714" height="1280" loading="lazy" decoding="async">
 *Privacy settings*
 
 ## Demo Videos
 
 ### Photo Logging Demo
 <div class="video-container">
-<video controls preload="auto" playsinline poster="/assets/waimind/img_07443f0164a8.jpg">
+<video controls preload="metadata" playsinline poster="/assets/waimind/img_07443f0164a8.jpg">
   <source src="/assets/waimind/video_02c702a3228c.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -64,7 +64,7 @@ Health data is never sold and never used for advertising targeting.
 
 ### Barcode Scanning & Manual Entry Demo
 <div class="video-container">
-<video controls preload="auto" playsinline poster="/assets/waimind/img_5a8eb766a452.jpg">
+<video controls preload="metadata" playsinline poster="/assets/waimind/img_5a8eb766a452.jpg">
   <source src="/assets/waimind/video_82abdb4c7a6b.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -79,16 +79,16 @@ Package name: `com.waimind.calorielogger`
 
 ## Privacy and data
 
-- **Privacy policy:** https://waimind01.github.io/waimind-legal/privacy
-- **Terms of use:** https://waimind01.github.io/waimind-legal/terms
-- **Data retention:** https://waimind01.github.io/waimind-legal/data-retention
-- **Delete your account and data:** in-app (Settings → Data & Privacy) or the account deletion page
+- **Privacy policy:** [https://waimind01.github.io/waimind-legal/privacy](https://waimind01.github.io/waimind-legal/privacy)
+- **Terms of use:** [https://waimind01.github.io/waimind-legal/terms](https://waimind01.github.io/waimind-legal/terms)
+- **Data retention:** [https://waimind01.github.io/waimind-legal/data-retention](https://waimind01.github.io/waimind-legal/data-retention)
+- **Delete your account and data:** [in-app (Settings → Data & Privacy)](https://waimind01.github.io/waimind-legal/delete-account) or the account deletion page
 
 The free version shows banner ads served by Google AdMob. Premium removes ads. Health data (including Health Connect) is never sold, never used for advertising targeting.
 
 ## Contact
 
-- **Support:** support@waimind.com
+- **Support:** [support@waimind.com](mailto:support@waimind.com)
 - **Publisher:** Waimind
 - **App:** Waimind: AI Calorie Tracker (Android)
 
