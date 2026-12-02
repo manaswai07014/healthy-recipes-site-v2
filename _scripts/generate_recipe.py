@@ -78,7 +78,7 @@ LLM_MODEL = os.environ.get("RECIPE_LLM_MODEL", "MiniMax-M3.1-Flash")
 NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY", "")
 NVIDIA_ENDPOINT = os.environ.get(
     "NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1/chat/completions")
-NVIDIA_MODEL = os.environ.get("RECIPE_NVIDIA_MODEL", "deepseek-ai/deepseek-v4.1-flash")
+NVIDIA_MODEL = os.environ.get("RECIPE_NVIDIA_MODEL", "minimaxai/minimax-m3.1-flash")
 
 if not NVIDIA_API_KEY:
     _nv_env = Path("/home/hermes/.hermes/.env")

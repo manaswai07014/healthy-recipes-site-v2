@@ -35,8 +35,15 @@ CONFIG_PATH = Path("/home/hermes/.hermes/config.yaml")
 
 # NVIDIA: deepseek-v4.1-flash is a *reasoning* model — it emits reasoning_content
 # next to the answer, so small max_tokens truncates the visible output.
-DEFAULT_NVIDIA_MODEL = "deepseek-ai/deepseek-v4.1-flash"
+# W100 (2026-12-02): deepseek-v4.1-flash reached end-of-life on 2026-11-16
+# and now returns HTTP 410 ("Gone") for every call. It must NOT be the
+# default any more — the live model is minimaxai/minimax-m3.1-flash
+# (configured via RECIPE_NVIDIA_MODEL in ~/.hermes/.env).
+DEFAULT_NVIDIA_MODEL = "minimaxai/minimax-m3.1-flash"
 DEFAULT_NVIDIA_BASE = "https://integrate.api.nvidia.com/v1"
+
+# Models known to be retired — never send a request to these.
+EOL_NVIDIA_MODELS = ("deepseek-v4.1-flash", "deepseek-ai/deepseek-v4.1-flash")
 
 # MiniMax-M2 was retired; keep the current model as the fallback.
 DEFAULT_MINIMAX_MODEL = "MiniMax-M3.1-Flash"
@@ -75,15 +82,28 @@ def _nvidia_from_config() -> tuple[str, str]:
 def _creds() -> dict[str, str]:
     env = _read_env_file(ENV_PATH)
     cfg_key, cfg_base = _nvidia_from_config()
+    # W100 (2026-12-02): the model must never fall back to the retired
+    # deepseek-v4.1-flash. The .env holds RECIPE_NVIDIA_MODEL=
+    # minimaxai/minimax-m3.1-flash (the live model); shell env overrides it,
+    # and the .env is consulted before the hard-coded default. The EOL guard
+    # below is defence-in-depth for the case where an EOL model is set
+    # explicitly somewhere.
+    nv_model = (
+        os.environ.get("RECIPE_NVIDIA_MODEL")
+        or env.get("RECIPE_NVIDIA_MODEL", "")
+        or DEFAULT_NVIDIA_MODEL
+    )
+    if any(eol in nv_model for eol in EOL_NVIDIA_MODELS):
+        print(f"[llm_client] WARNING: model {nv_model} is EOL (HTTP 410) — "
+              f"using {DEFAULT_NVIDIA_MODEL}", file=sys.stderr)
+        nv_model = DEFAULT_NVIDIA_MODEL
     return {
         "nv_key": os.environ.get("NVIDIA_API_KEY") or env.get("NVIDIA_API_KEY", "") or cfg_key,
         "nv_base": (os.environ.get("NVIDIA_BASE_URL")
                     or env.get("NVIDIA_BASE_URL", "")
                     or cfg_base
                     or DEFAULT_NVIDIA_BASE).rstrip("/"),
-        "nv_model": (os.environ.get("RECIPE_NVIDIA_MODEL")
-                     or env.get("RECIPE_NVIDIA_MODEL", "")
-                     or DEFAULT_NVIDIA_MODEL),
+        "nv_model": nv_model,
         "mm_key": os.environ.get("MINIMAX_CN_API_KEY") or env.get("MINIMAX_CN_API_KEY", ""),
         "mm_base": (os.environ.get("MINIMAX_CN_BASE_URL")
                     or env.get("MINIMAX_CN_BASE_URL", "")
