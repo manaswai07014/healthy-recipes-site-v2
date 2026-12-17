@@ -1,0 +1,29 @@
+{%- comment -%}
+Waimind app CTA — MAIN inline box (recipe pages).
+Placed in _layouts/recipe.html right after the Method section, before the FAQ.
+Tracking: Google Play ignores utm_* on the direct store URL — the install
+referrer must be passed as the `referrer` query param (percent-encoded).
+Tag: utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo
+       &utm_content=recipe_inline
+Rollback: delete this include + its one-line {% include %} in recipe layout.
+{%- endcomment -%}
+<div class="wm-app-cta" style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;display:flex;gap:14px;align-items:flex-start;">
+  <img class="wm-app-cta-icon" src="{{ '/assets/waimind/waimind-app-icon-192.png' | relative_url }}"
+       alt="Waimind app icon" width="56" height="56" loading="lazy" decoding="async"
+       style="flex:0 0 auto;width:56px;height:56px;border-radius:12px;display:block;">
+  <div style="min-width:0;">
+    <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+    <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+      Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+      estimates your meal from a photo, scans barcodes and nutrition labels,
+      counts your steps, and gives you an AI weekly diet report — all in one diary.
+      Every estimate can be checked and edited before you save it.
+    </p>
+    <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&amp;referrer=utm_source%3Dwaimind_recipes%26utm_medium%3Dweb%26utm_campaign%3Dapp_promo%26utm_content%3Drecipe_inline"
+       target="_blank" rel="noopener"
+       style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+      Get Waimind on Google Play
+    </a>
+    <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android</p>
+  </div>
+</div>
