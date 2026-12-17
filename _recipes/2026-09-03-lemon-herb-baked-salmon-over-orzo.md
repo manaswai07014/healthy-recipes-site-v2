@@ -107,6 +107,23 @@ image_prompt: Overhead shot of baked salmon with roasted vegetables and orzo on 
   white ceramic plate, natural lighting, 16:9 food photography
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Lemon-Herb Baked Salmon Over Orzo
 
 This dish captures the essence of sun-drenched Mediterranean coastlines: bright citrus notes, fragrant herbs, and the rich, buttery texture of perfectly baked salmon. The technique of roasting vegetables alongside the fish allows their natural sugars to caramelize while the salmon stays moist in the enclosed oven environment. Za'atar—a Middle Eastern blend of thyme, sumac, and sesame—adds an aromatic complexity that elevates simple weeknight ingredients into something memorable. Light orzo, tossed with fresh parsley and lemon, provides a delicate starch base that soaks up the pan juices without weighing you down. Each forkful delivers flaky fish, tender-crisp vegetables, and herb-kissed pasta in balanced harmony.

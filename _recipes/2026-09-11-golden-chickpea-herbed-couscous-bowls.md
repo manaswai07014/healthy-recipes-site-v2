@@ -75,6 +75,23 @@ chef_tips: |
 image_prompt: "Overhead shot of two Mediterranean couscous grain bowls with golden chickpeas, cherry tomatoes, and tahini sauce drizzled on top, 16:9 food photography"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Golden Chickpea & Herbed Couscous Bowls
 
 There's something deeply satisfying about a bowl that comes together in under 40 minutes yet tastes like it demanded your attention all afternoon. These Mediterranean grain bowls showcase the beautiful contrast of textures that makes this cuisine so compelling—fluffy, herb-scented couscous against the nutty crunch of pan-toasted chickpeas, all brought together by a silky tahini sauce brightened with lemon and garlic. The smoked paprika in the chickpea step adds a subtle depth that elevates the entire dish beyond the ordinary grain bowl. We finish with a shower of fresh parsley and a drizzle of that gorgeous sesame dressing, creating a weeknight dinner that feels worthy of a leisurely Sunday.

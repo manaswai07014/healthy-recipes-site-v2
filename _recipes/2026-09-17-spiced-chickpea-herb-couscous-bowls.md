@@ -74,6 +74,23 @@ chef_tips: |
 image_prompt: "Overhead shot of two Mediterranean couscous bowls with crispy chickpeas, cherry tomatoes, cucumber, and tahini drizzle on a marble surface, 16:9 food photography"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Spiced Chickpea & Herb Couscous Bowls
 
 There's something deeply satisfying about a bowl where every component plays a distinct role. This Mediterranean creation layers fluffy, herb-kissed couscous against crunchy spiced chickpeas, their cumin-forward crust providing textural contrast to the tender grain beneath. A cucumber and tomato salad brings bright, juicy freshness, while a silky tahini dressing ties everything together with its nutty, lemony depth. The salad greens anchor the bowl with a grassy backdrop that lightens the entire composition. These bowls come together in thirty minutes, making them ideal for busy weeknights when you want something nourishing without spending hours at the stove. The chickpeas develop their best crispiness when roasted at high heat until golden-brown—this step is non-negotiable for achieving that satisfying crunch.

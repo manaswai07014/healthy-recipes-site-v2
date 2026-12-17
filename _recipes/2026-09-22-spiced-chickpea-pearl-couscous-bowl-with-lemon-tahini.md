@@ -77,6 +77,23 @@ chef_tips: |
 image_prompt: "Overhead shot of a Mediterranean couscous bowl with golden chickpeas, fluffy couscous, cherry tomatoes, and cucumber on a bed of arugula, drizzled with white tahini sauce, 16:9 food photography"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Spiced Chickpea & Pearl Couscous Bowl with Lemon Tahini
 
 There's a particular satisfaction in building a bowl where every element plays a distinct role. This Mediterranean creation layers fluffy whole wheat pearl couscous beneath warm chickpeas that have developed a fragrant, golden crust from a brief stint in a screaming-hot skillet. The chickpeas carry earthy cumin warmth, the couscous offers a delicate nuttiness, and crisp cucumber and bright cherry tomatoes provide textural contrast and acidity. Crown it all with a silky tahini sauce that flows across the bowl in creamy ribbons—its richness tempered by sharp lemon and a whisper of garlic. The result is a composed plate that feels intentional and satisfying, yet comes together in under 30 minutes. This is the kind of dinner that looks impressive on the table but requires no theatrical effort from the cook.

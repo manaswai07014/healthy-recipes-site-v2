@@ -70,4 +70,21 @@ chef_tips: |
   For an even lighter version, swap the potato for 200g of cauliflower florets — saves about 30 kcal per portion. The soup keeps well in the fridge for up to 2 days; the lemon flavour actually deepens on the second day. If you can't find hake, cod, haddock or pollack all work beautifully. Avoid oily fish like salmon or mackerel, which will overpower the delicate broth.
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 Developed, tested, and nutrition-verified by our editorial kitchen.

@@ -66,6 +66,23 @@ chef_tips: |
 image_prompt: "Overhead shot of spaghetti pasta in a wide white bowl, rustic tomato sauce clinging to strands, halved cherry tomatoes scattered around the edges, a whole burrata cheese ball in the center with cream visibly flowing, torn basil and cracked pepper scattered on top, olive oil glistening, natural window lighting, 16:9 food photography"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Burrata & Cherry Tomato Spaghetti
 
 There's a moment when the burrata breaks open and everything changes—the sauce transforms from bright and chunky into something luxuriously velvety, each strand of pasta coated in that flowing cream. This is the kind of dish that makes people pause mid-bite. Cherry tomatoes, halved and roasted directly in their own juices, burst with concentrated sweetness against the herbal freshness of torn basil. The key is restraint: let the burrata do the heavy lifting for richness rather than drowning the dish in oil. With al dente spaghetti absorbing that chunky tomato sauce, this delivers the drama of restaurant pasta in under 40 minutes. Serve it family-style in the pan or plate it individually with the burrata as a centerpiece—either way, make sure everyone sees that satisfying moment when the cheese breaks.

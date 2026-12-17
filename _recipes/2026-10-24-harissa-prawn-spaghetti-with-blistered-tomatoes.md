@@ -49,6 +49,23 @@ chef_tips: |
 image_prompt: "Overhead shot of harissa prawn spaghetti with blistered cherry tomatoes and broccoli, garnished with lemon zest and parsley, in a rustic ceramic bowl, 16:9 food photography"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Harissa Prawn Spaghetti with Blistered Tomatoes
 
 This is the kind of dinner that feels indulgent but eats light. The trick is in the layering: garlic-infused oil, tomatoes blistered until they slump into a jammy sauce, and plump prawns that soak up the smoky, rose-hued harissa. Wholewheat spaghetti adds nutty backbone and fiber, while long-stem broccoli brings a fresh, grassy snap. A final hit of lemon zest cuts through the richness and wakes everything up. It comes together in half an hour, most of which is hands-off, making it a realistic weeknight option. The sauce clings to every strand thanks to a splash of starchy pasta water, so each forkful delivers the full spectrum of flavors. Serve it straight from the pan with a crisp green salad on the side if you like, though it stands perfectly well on its own.

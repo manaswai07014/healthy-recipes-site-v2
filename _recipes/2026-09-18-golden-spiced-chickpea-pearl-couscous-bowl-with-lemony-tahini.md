@@ -73,6 +73,23 @@ chef_tips: |
 image_prompt: "Overhead shot of two Mediterranean couscous bowls with crispy golden chickpeas, bright tomatoes, diced cucumber, and lemony tahini sauce drizzled over fluffy pearl couscous on a rustic wooden table"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Golden Spiced Chickpea & Pearl Couscous Bowl with Lemony Tahini
 
 There is something deeply satisfying about a bowl that comes together in forty minutes yet tastes like you spent much longer at the stove. This Mediterranean grain bowl centers on fluffy whole wheat pearl couscous—nutty, quick-cooking, and far more interesting than its instant couscous cousins—topped with chickpeas roasted until their edges blister and pop. The secret is that extra few minutes of roasting time: you want deep golden spots and that faint split in the chickpea skin, which creates pockets of crunch. A lemony tahini-yogurt sauce ties everything together, its tangy creaminess cutting through the earthy cumin on the chickpeas while adding significant protein. Fresh cucumber and bright cherry tomatoes bring juicy contrast against the warm grains. This bowl is the kind of dinner that makes you feel accomplished without breaking a sweat.

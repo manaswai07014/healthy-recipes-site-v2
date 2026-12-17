@@ -75,6 +75,23 @@ chef_tips: |
 image_prompt: "Overhead shot of two Mediterranean couscous grain bowls with spiced chickpeas, diced cucumber, cherry tomatoes, and tahini sauce drizzled on top, surrounded by fresh parsley"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Spiced Chickpea & Fluffy Couscous Bowls with Creamy Tahini
 
 There's something deeply satisfying about building a bowl where every element has a distinct purpose: the fluffy, herb-kissed couscous as a canvas; the chickpeas roasted just enough to develop a subtle warmth from the cumin; the cucumber adding a refreshing crunch; and the tahini sauce pulling everything together with its rich, nutty finish. This Mediterranean creation takes shape in under 30 minutes, making it a weeknight workhorse without sacrificing the kind of layered flavors you'd expect from a weekend project. The tahini dressing—tangy from lemon, fragrant from fresh garlic—transforms humble ingredients into something that feels genuinely nourishing. Serve these bowls while the couscous is still warm so the heat gently wilts the greens at the edges, creating a textural contrast between the tender greens and the crisp cucumber.

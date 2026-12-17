@@ -77,6 +77,23 @@ chef_tips: |
 image_prompt: "Overhead shot of two assembled Mediterranean grain bowls with golden spiced chickpeas, fluffy couscous, and bright vegetables drizzled with tahini sauce, 16:9 food photography"
 ---
 
+
+<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
+  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
+  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
+    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
+    estimates your meal from a photo, scans barcodes and nutrition labels,
+    counts your steps, and gives you an AI weekly diet report — all in one diary.
+    Every estimate can be checked and edited before you save it.
+  </p>
+  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
+    Get Waimind on Google Play
+  </a>
+  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
+</div>
+
 # Spiced Chickpea and Couscous Bowls with Lemon Tahini
 
 These buildable bowls bring together the warm, earthy tones of spiced chickpeas with the light, fluffy texture of whole wheat couscous. The chickpeas develop a satisfying crunch on the outside while remaining creamy within, their flavor deepened by cumin and a whisper of smoked paprika. Cool cucumber and bright cherry tomatoes cut through the richness, while a silky tahini sauce—brightened with lemon and garlic—ties every element together. A small dollop of Greek yogurt adds a cooling tang that rounds out the plate. This is the kind of meal that feels substantial without weighing you down: ready in 30 minutes, packed with 19 grams of protein, and endlessly adaptable to whatever vegetables you have on hand.
