@@ -66,23 +66,6 @@ chef_tips: |
 image_prompt: "Overhead shot of spaghetti with rustic tomato sauce, topped with torn burrata and halved cherry tomatoes in a wide white bowl, olive oil glistening, fresh basil scattered, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Burrata with Rustic Tomato Sauce
 
 There's a reason Italian grandmothers never put cream in tomato sauce—fresh cheese does the richness work. This dish puts that philosophy into practice: a simple pan of crushed San Marzano tomatoes, fragrant with garlic and brightened by torn basil, serves as the backdrop for burrata's decadent creaminess. The key is technique: cook the garlic just until it's golden and fragrant, not brown and bitter. Let the sauce reduce until it clings to the pasta without pooling in the bowl. When you pierce that burrata at the table, the molten center should cascade across the noodles like a silky sauce of its own. This is the kind of dish that looks effortful but rewards simplicity.

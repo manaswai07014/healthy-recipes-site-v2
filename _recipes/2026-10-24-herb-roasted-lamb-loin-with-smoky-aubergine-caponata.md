@@ -66,23 +66,6 @@ chef_tips: |
 image_prompt: "Overhead shot of herb-roasted lamb loin sliced over smoky aubergine caponata with wilted spinach and roasted new potatoes, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Herb-Roasted Lamb Loin with Smoky Aubergine Caponata
 
 Caponata is one of Sicily's great gifts to the vegetable drawer — a sweet-sour stew of aubergine, pepper and tomato that tastes far richer than its ingredients suggest. Here it becomes the bed for a lean lamb loin fillet, rubbed with rosemary and garlic and roasted until just pink. The lamb stays juicy because the fillet is small and quick-cooking, and the caponata does the heavy lifting on flavour with briny olives, capers and a hit of balsamic. Wilted spinach and a few roasted new potatoes round out the plate, so you get a proper Sunday-style dinner without the heaviness of a traditional roast. The whole thing comes together in under an hour, and the caponata is even better the next day — if it lasts that long.

@@ -61,21 +61,4 @@ chef_tips: |
   The secret to a good stir-fry is high heat and not overcrowding the pan — cook the chicken in two batches if needed. For an extra-vegetable boost, throw in a handful of sliced shiitake mushrooms or snow peas along with the broccoli. Serve over cauliflower rice for an even lower-carb option (saves about 100 kcal per serving).
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 Developed, tested, and nutrition-verified by our editorial kitchen.

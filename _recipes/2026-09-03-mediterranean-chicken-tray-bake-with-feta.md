@@ -103,23 +103,6 @@ image_prompt: Overhead shot of Mediterranean herb-roasted chicken tray bake with
   roasted vegetables and crumbled feta, soft natural light, 16:9 food photography
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Mediterranean Chicken Tray Bake with Feta and Summer Vegetables
 
 This tray bake captures the essence of sun-drenched Mediterranean evenings without requiring a full summer kitchen. The technique of roasting vegetables at high heat first, then adding the chicken to finish, ensures everything reaches the table at precisely the right moment—vegetables with blistered, jammy edges and chicken that stays juicy through a gentle final sear. Smoked paprika adds subtle depth that standard paprika cannot achieve, while the crumbled feta melts into the warm vegetables, creating pockets of briny richness throughout. The entire dish comes together in under an hour with one pan and minimal cleanup, making it ideal for weeknight dinners when you want something that feels considerably more thoughtful than its effort suggests. Serve with crusty whole grain bread to soak up the fragrant herb oil pooled at the bottom of the pan.

@@ -72,23 +72,6 @@ chef_tips: |
 image_prompt: "Overhead shot of two Mediterranean couscous bowls with spiced chickpeas, cherry tomatoes, cucumber, and tahini sauce drizzled over mixed greens, natural lighting, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Spiced Chickpea & Couscous Bowls with Tangy Tahini Drizzle
 
 These satisfying bowls bring together the nutty warmth of whole wheat couscous with caramelized chickpeas that develop a crispy exterior when seared in a hot pan. The key is allowing the cumin-spiced chickpeas to develop color—this Maillard reaction creates depth and complexity that elevates the dish beyond simple weeknight cooking. A silky tahini sauce, brightened with lemon and tempered with water, pools around the vegetables and grains, creating contrasting textures with every bite. The raw cucumber and halved tomatoes provide a refreshing counterpoint to the warm couscous, making this a complete meal that feels substantial without weighing you down. Perfect for meal prep when you keep each component separate until serving time.

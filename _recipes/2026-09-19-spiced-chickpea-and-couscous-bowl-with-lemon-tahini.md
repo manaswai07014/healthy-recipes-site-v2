@@ -77,23 +77,6 @@ chef_tips: |
 image_prompt: "Overhead shot of two assembled grain bowls with golden roasted chickpeas, fluffy couscous, and cherry tomatoes atop salad greens, drizzled with white tahini sauce, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Spiced Chickpea and Couscous Bowl with Lemon Tahini
 
 There is something deeply satisfying about building a bowl where every element plays a distinct role. Here, golden chickpeas carry a warm cumin note and develop a pleasant crunch during their stint in a hot oven. Fluffy pearl couscous, stirred with olive oil and fresh parsley while still steaming, absorbs the herb's bright flavor. Cool cucumber and sweet-tart cherry tomatoes cut through the richness, while a tahini sauce—brightened with lemon and garlic—ties everything together in silky ribbons. This bowl comes together in 35 minutes with mostly pantry and refrigerator staples, making it ideal for those evenings when you want something nourishing without spending much time at the stove. The contrast of temperatures and textures ensures each bite feels complete, not monotonous.

@@ -75,23 +75,6 @@ chef_tips: |
 image_prompt: "Overhead shot of golden Mediterranean fish soup in a wide white bowl, saffron-coloured broth visible, chunks of white and pink fish, fennel fronds and parsley scattered on top, crusty bread beside it, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Mediterranean Fisherman's Soup
 
 There's a particular magic that happens when saffron meets fish in a hot broth—the threads release their golden pigments, perfuming the liquid with that unmistakable honey-floral note that defines the coastal cuisines of Provence and Catalonia. This soup celebrates that union, building layers of sweetness from slow-caramelised fennel and leeks, a splash of dry white wine, and just enough tomato paste to give the broth backbone without overwhelming the delicate fish. The addition of salmon provides richness and omega-3s while keeping the dish firmly in high-protein territory. Serve in warmed bowls to maintain temperature throughout the meal—this is a dish best enjoyed immediately, the fish silky and the broth deeply aromatic.

@@ -68,23 +68,6 @@ chef_tips: |
 image_prompt: Overhead shot of Sicilian swordfish rolls on a white ceramic plate, golden-brown exterior with visible herb stuffing, garnished with fresh basil, shallow depth of field, rustic wooden table, bright natural kitchen light --ar 16:9
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Sicilian Swordfish Rolls Stuffed with Pine Nuts, Raisins, and Herbs
 
 Tender swordfish steaks are rolled around a sweet-savory stuffing of toasted pine nuts, plump raisins, and fresh herbs, then baked with white wine until perfectly flaky at 63°C. The contrast of textures—crispy breadcrumb exterior against buttery fish—delivers the rustic elegance of a Sicilian trattoria in under an hour.

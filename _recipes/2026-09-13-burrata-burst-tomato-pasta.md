@@ -63,23 +63,6 @@ chef_tips: |
 image_prompt: "Overhead shot of rustic Italian pasta in a wide white bowl, torn burrata in the center with creamy center spilling onto tomato-coated spaghetti, surrounded by halved cherry tomatoes and fresh basil, soft natural lighting, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Burrata & Burst Tomato Pasta
 
 There's something undeniably theatrical about tearing open a ball of burrata at the dinner table. Its milky, yielding interior spills across pasta dressed in a deeply flavored tomato sauce, creating moments of pure indulgence with every bite. This recipe channels the spirit of a trattoria in Modena—where simple ingredients meet technique and restraint. The sauce builds flavor through patient reduction, concentrating the tomatoes until they become jammy and complex. Fresh cherry tomatoes add bright sweetness that cuts through the richness, while a generous handful of basil brings that unmistakable Italian herbal note. The result is a restaurant-worthy dish that comes together in under 40 minutes, proving that sometimes the most memorable meals are built on restraint rather than excess.

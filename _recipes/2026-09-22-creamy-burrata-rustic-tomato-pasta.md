@@ -64,23 +64,6 @@ chef_tips: |
 image_prompt: "Overhead shot of creamy burrata pasta with cherry tomatoes and basil in a rustic serving dish, 16:9 food photography"
 ---
 
-
-<div style="background:#f0f7f0;border:1px solid #cfe3cf;border-radius:12px;padding:16px 20px;margin:24px 0;font-family:sans-serif;">
-  <h3 style="margin:0 0 8px;color:#1b4332;">📸 Track this meal with Waimind</h3>
-  <p style="margin:0 0 12px;color:#333;line-height:1.5;">
-    Snap a photo and know your calories. <strong>Waimind: AI Calorie Tracker</strong>
-    estimates your meal from a photo, scans barcodes and nutrition labels,
-    counts your steps, and gives you an AI weekly diet report — all in one diary.
-    Every estimate can be checked and edited before you save it.
-  </p>
-  <a href="https://play.google.com/store/apps/details?id=com.waimind.calorielogger&utm_source=waimind_recipes&utm_medium=web&utm_campaign=app_promo"
-     target="_blank" rel="noopener"
-     style="display:inline-block;background:#2ea043;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;">
-    Get Waimind on Google Play
-  </a>
-  <p style="margin:10px 0 0;color:#666;font-size:13px;">Free on Android · No account needed to start</p>
-</div>
-
 # Creamy Burrata & Rustic Tomato Pasta
 
 When you want pasta that feels special without the effort, this is the dish that delivers. The magic happens when cool, creamy burrata meets the heat of just-cooked pasta—the cheese melts into silky ribbons that coat every strand. San Marzano tomatoes, broken into rustic chunks and simmered with garlic and basil, create a sauce that's bright, savory, and deeply satisfying. It's the kind of meal that looks like it took hours but comes together in under 30 minutes, making it perfect for weeknights when you want something impressive.
